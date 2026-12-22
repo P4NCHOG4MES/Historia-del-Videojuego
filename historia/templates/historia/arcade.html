@@ -1,0 +1,133 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section>
+
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">La Era Arcade (1970s)</h2>
+
+    <p class="text-lg leading-relaxed mb-6">
+        Los <strong>años 70</strong> sacaron a los videojuegos de los laboratorios y los llevaron a <em>bares, boleras y salones recreativos</em>. 
+        Aquí comienza la industria moderna, junto al nacimiento de sus primeros gigantes.  
+        El clásico “<strong>Insert Coin</strong>” se convierte en parte de la cultura popular.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mb-3">El Primer Intento… y el Primer Éxito</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        <strong>Nolan Bushnell</strong>, tras jugar <em>Spacewar!</em> en la universidad, se obsesionó con hacer videojuegos para el público común.
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+        <li>
+            <strong>1971 – Computer Space:</strong> Bushnell y Ted Dabney lanzan el primer arcade comercial. 
+            Su futurístico gabinete de fibra de vidrio se volvió icónico, pero el juego fue un fracaso: era demasiado complejo.
+        </li>
+        <li>
+            <strong>1972 – Atari y PONG:</strong> Fundan Atari y lanzan <strong>PONG</strong>, un juego simple pero adictivo.
+            El primer gabinete se “averió”… porque estaba lleno de monedas. Fue un éxito inmediato.
+        </li>
+    </ul>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-6">
+        <figure>
+            <img src="{% static 'historia/images/arcade_computer_space.jpg' %}" class="rounded-lg shadow-md w-full h-96 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                El gabinete futurista de <strong>Computer Space</strong> (1971).
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/arcade_pong_gabinete.jpg' %}" class="rounded-lg shadow-md w-full h-96 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Un gabinete original de <strong>PONG</strong> (1972).
+            </figcaption>
+        </figure>
+    </div>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">El Videojuego Llega a Casa</h3>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+        <li>
+            <strong>1972 – Magnavox Odyssey:</strong> La primera consola casera. Usaba plantillas físicas para simular gráficos. 
+            Atari fue demandada por copiar su juego de tenis.
+        </li>
+        <li>
+            <strong>1975 – Home Pong:</strong> Éxito rotundo en Navidad. Inicia la primera ola de “consolas clon”.
+        </li>
+        <li>
+            <strong>1977 – Atari 2600 (VCS):</strong> Revoluciona la industria con <strong>cartuchos intercambiables</strong>. 
+            Ya no comprabas un juego, sino un sistema.
+        </li>
+    </ul>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/arcade_atari_2600.jpg' %}" class="rounded-lg shadow-md w-full h-81 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            La legendaria <strong>Atari 2600</strong> y sus controles.
+        </figcaption>
+    </figure>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">La Edad de Oro de los Arcades</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        El éxito de PONG desató una explosión creativa. Los arcades se volvieron centros sociales y culturales.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/arcade_space_invaders_gabinete.jpg' %}" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Space Invaders (1978).</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/arcade_asteroids.jpg' %}" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Asteroids (1979).</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/arcade_pacman.jpg' %}" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Pac-Man (1980).</figcaption>
+        </figure>
+    </div>
+
+    <br/>
+
+    <div class="grid grid-cols-2 md:grid-cols-2 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/arcade_Donkey_Kong.jpg' %}" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Donkey Kong (1981).</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/galaga.jpg' %}" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Galaga (1981).</figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6">
+        <li><strong>Space Invaders (1978):</strong> Primer gran fenómeno. Populariza el “High Score”.</li>
+        <li><strong>Asteroids (1979):</strong> Gráficos vectoriales fluidos e innovadores.</li>
+        <li><strong>Pac-Man (1980):</strong> Primer ícono global. Introduce personajes y power-ups.</li>
+        <li><strong>Donkey Kong (1981):</strong> Nace Jumpman (Mario) y las historias dentro de juegos.</li>
+        <li><strong>Galaga (1981):</strong> Eleva la fórmula de Space Invaders con ataques en picada.</li>
+    </ul>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

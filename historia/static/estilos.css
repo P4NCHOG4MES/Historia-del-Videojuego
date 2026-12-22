@@ -1,0 +1,46 @@
+/* === CONTENEDOR DE NAVEGACIÓN === */
+.navegacion-eras {
+    display: flex;
+    justify-content: center; /* Centra los botones */
+    gap: 20px; /* Espacio entre los botones */
+    margin: 60px 0 40px 0; /* Margen arriba y abajo */
+    flex-wrap: wrap; /* Para que se acomoden en celulares */
+}
+
+/* === ESTILO BASE DE LOS BOTONES === */
+.btn-era {
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif; /* O tu fuente preferida */
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Botón SIGUIENTE (Gradiente Azul/Morado) */
+.btn-siguiente {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+.btn-siguiente:hover {
+    transform: translateX(5px); /* Se mueve un poco a la derecha */
+    box-shadow: 0 8px 20px rgba(118, 75, 162, 0.4);
+}
+
+/* Botón ANTERIOR (Gris elegante o color suave) */
+.btn-anterior {
+    background-color: #ffffff;
+    color: #546e7a;
+    border: 2px solid #e1e8ed;
+}
+.btn-anterior:hover {
+    transform: translateX(-5px); /* Se mueve un poco a la izquierda */
+    background-color: #f8f9fa;
+    border-color: #cfd8dc;
+    color: #2c3e50;
+}

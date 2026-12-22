@@ -1,0 +1,121 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section class="text-justify">
+
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">Pioneros (1950s - 1960s)</h2>
+
+    <p class="text-lg leading-relaxed mb-6">
+        En los inicios no existía industria, ni “gamers”, ni cultura del videojuego.  
+        Solo enormes computadoras del tamaño de una habitación que costaban millones de dólares.  
+        Los videojuegos nacieron como <strong>experimentos académicos</strong> y <strong>demostraciones técnicas</strong>, creados por ingenieros que se preguntaban:  
+        <em>“¿Podemos hacer que esta máquina juegue?”</em>
+    </p>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">Los Primeros Destellos Académicos</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Los primeros videojuegos no buscaban entretener, sino mostrar el potencial de la computación.
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+        <li><strong>1950 – Bertie the Brain:</strong> Construido por Josef Kates en Canadá, una enorme máquina creada para jugar “tres en raya”. Fue exhibido y luego desmantelado.</li>
+        <li><strong>1951 – Nimrod:</strong> Diseñado en el Reino Unido para demostrar el cálculo en computadoras a través del juego “Nim”.</li>
+        <li><strong>1952 – OXO:</strong> Creado por Alexander S. Douglas en Cambridge como parte de su tesis doctoral, otra versión computarizada del tres en raya en una EDSAC.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">El Verdadero Nacimiento del Juego</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        El salto de simple demostración a un juego hecho <strong>para entretener</strong> ocurrió en un laboratorio militar estadounidense.
+    </p>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/pioneros_tennis_for_two.jpg' %}" 
+            alt="Tennis for Two" 
+            class="rounded-lg shadow-md w-full h-85 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            Osciloscopio mostrando <em>Tennis for Two</em> (1958).
+        </figcaption>
+    </figure>
+
+    <p class="text-lg leading-relaxed mb-4">
+        <strong>1958 – Tennis for Two:</strong> Creado por el físico William Higinbotham junto a Robert Dvorak.  
+        Su objetivo era mostrar algo más interesante que simples instrumentos de laboratorio.  
+        En un osciloscopio lograron simular la física de un juego de tenis simple, sorprendiendo al público que hacía largas colas para jugar.  
+        Es considerado el primer videojuego creado exclusivamente para entretener.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">La Cultura Hacker del MIT: ¡Spacewar!</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        La verdadera cultura “gamer” nace aquí.  
+        En 1961, el MIT recibió una PDP-1, una de las primeras computadoras con monitor.
+    </p>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/pioneros_spacewar.jpg' %}" 
+            alt="Spacewar!" 
+            class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            <em>Spacewar!</em> ejecutándose en una PDP-1 (1962).
+        </figcaption>
+    </figure>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+        <li>
+            <strong>1962 – Spacewar!:</strong> Creado por Steve Russell junto con Martin Graetz y Wayne Wiitanen, del Tech Model Railroad Club.
+        </li>
+
+        <li>
+            <strong>¿Por qué es tan importante?</strong>
+            <ul class="list-circle list-inside ml-6 mt-2 space-y-2">
+                <li>Incluía física real: una estrella con gravedad afectaba las naves.</li>
+                <li>Tenía controles avanzados: rotación, aceleración, disparos y “hiperespacio”.</li>
+                <li>Inspiró los primeros controles personalizados, prototipos de las “gamepads”.</li>
+                <li>Fue de código abierto; otras universidades lo modificaron y DEC lo incluía gratis en sus computadoras.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">El Padre de las Consolas Caseras</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Paralelamente, Ralph Baer imaginó algo revolucionario:  
+        <em>“Podríamos usar una televisión para algo más que solo verla.”</em>
+    </p>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/pioneros_brown_box.jpg' %}" 
+            alt="Ralph Baer y la Brown Box" 
+            class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            Ralph Baer con su prototipo <strong>Brown Box</strong> (1967).
+        </figcaption>
+    </figure>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Entre 1967 y 1969, Baer y su equipo desarrollaron siete prototipos distintos.  
+        La “Brown Box” podía ejecutar juegos simples como “Chase Game” y deportes básicos.  
+        Este dispositivo se convertiría, años después, en la primera consola comercial de la historia: la <strong>Magnavox Odyssey</strong>.
+    </p>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

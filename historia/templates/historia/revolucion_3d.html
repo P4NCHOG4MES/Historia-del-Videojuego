@@ -1,0 +1,135 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section>
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">La Revolución 3D <span class="italic text-indigo-200">(Mediados de los 90s)</span></h2>
+
+    <p class="text-lg leading-relaxed mb-6">
+        La transición a los <strong class="text-green-300">32/64 bits</strong> fue una de las más <span class="italic">brutales e impactantes</span> de la historia. 
+        El 3D poligonal —popularizado por arcades como <span class="font-semibold text-indigo-200">Virtua Fighter</span>— marcaba el futuro. 
+        Este salto redefinió la industria: creó a un nuevo rey (<strong class="text-yellow-300">Sony</strong>), casi destruyó a Sega, y llevó a Nintendo por un camino distinto. 
+        La introducción del eje “Z” transformó para siempre el diseño de videojuegos.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-gray-300 mb-3">El Nuevo Jugador: <span class="text-yellow-400">SONY</span> — <em>La Venganza</em></h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Sony colaboraba con Nintendo en un lector de CD para la SNES, llamado <strong class="italic">SNES PlayStation</strong>. 
+        Pero en el CES de 1991, Nintendo anunció sorpresivamente que cancelaba el trato y se asociaba con Philips. 
+    </p>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Ken Kutaragi, indignado, convenció a la junta de Sony de no abandonar el proyecto y, en cambio, convertirlo en su propia consola. 
+        Una <strong class="text-indigo-300">venganza histórica</strong>.
+    </p>
+
+    <blockquote class="border-l-4 border-indigo-400 pl-4 italic text-gray-300 my-6">
+        <p class="text-xl">En el E3 de 1995, Sega anunció la Saturn a "$399". Minutos después, Sony subió al escenario, dijo <strong class="text-green-300 text-2xl">$299</strong>… y se fue. Un golpe letal.</p>
+    </blockquote>
+    
+    <figure class="my-6">
+        <img src="{% static 'historia/images/3d_playstation_consola.jpg' %}" alt="PlayStation 1" class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            La consola <strong>PlayStation 1</strong> original.
+        </figcaption>
+    </figure>
+
+    <h4 class="text-xl font-semibold text-yellow-300 mt-6 mb-3">La PlayStation (PS1, 1995)</h4>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+        <li>
+            <strong class="text-yellow-200">El Formato CD-ROM:</strong> La clave del éxito. Almacenamiento enorme (700MB) y producción baratísima.
+        </li>
+        <li>
+            <strong class="text-yellow-200">Marketing para Adultos:</strong> Sony posicionó la PS1 como un dispositivo moderno, no un “juguete”.
+        </li>
+        <li>
+            <strong class="text-yellow-200">Apoyo Masivo de las Third-Parties:</strong> Sony facilitó la programación y atrajo estudios gigantes.
+        </li>
+        <li>
+            <strong class="text-yellow-200">Final Fantasy VII (1997):</strong> El golpe maestro que consolidó a la PS1 como una potencia.
+        </li>
+    </ul>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+        <figure>
+            <img src="{% static 'historia/images/3d_resident_evil.jpg' %}" alt="Resident Evil" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Resident Evil (1996).</figcaption>
+        </figure>
+        <figure>
+            <img src="{% static 'historia/images/3d_tomb_raider.jpg' %}" alt="Tomb Raider" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Tomb Raider (1996).</figcaption>
+        </figure>
+        <figure>
+            <img src="{% static 'historia/images/3d_metal_gear_solid.jpg' %}" alt="Metal Gear Solid" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Metal Gear Solid (1998).</figcaption>
+        </figure>
+    </div>
+
+    <p class="text-lg leading-relaxed mb-4 mt-6">
+        La PS1 se convirtió en la cuna de franquicias icónicas: 
+        <span class="font-semibold text-yellow-300">Tomb Raider</span>, 
+        <span class="font-semibold text-yellow-300">Resident Evil</span> y 
+        <span class="font-semibold text-yellow-300">Metal Gear Solid</span>. 
+        Tres pilares de la industria moderna.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-red-400 mt-8 mb-3">NINTENDO 64 (1996): <span class="italic text-gray-300">Calidad sobre Cantidad</span></h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Nintendo apostó por el cartucho: tiempos de carga casi nulos, pero poco espacio y costos elevados. 
+        Perdió apoyo masivo de terceros, pero los juegos que creó… fueron revolucionarios.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <figure>
+            <img src="{% static 'historia/images/3d_n64_controller.jpg' %}" alt="Control N64" class="rounded-lg shadow-md w-full h-72 object-contain">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Control N64 con stick analógico.</figcaption>
+        </figure>
+        <figure>
+            <img src="{% static 'historia/images/3d_mario_64.jpg' %}" alt="Super Mario 64" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Super Mario 64.</figcaption>
+        </figure>
+        <figure>
+            <img src="{% static 'historia/images/oot.jpg' %}" alt="Ocarina of Time" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">The Legend of Zelda: Ocarina of Time.</figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6">
+        <li><strong class="text-red-300">El Stick Analógico:</strong> Una innovación que se volvió estándar.</li>
+        <li><strong class="text-red-300">Super Mario 64:</strong> El “manual” del movimiento 3D.</li>
+        <li><strong class="text-red-300">Ocarina of Time:</strong> Introdujo el legendario <em>Z-Targeting</em>.</li>
+        <li><strong class="text-red-300">Multijugador Local:</strong> GoldenEye 007 redefinió los FPS en consola.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-green-400 mt-8 mb-3">El Noble Fracaso: <span class="text-blue-300">Sega Saturn</span></h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        La Saturn era potente en 2D pero complicada para el 3D. Su arquitectura difícil, su lanzamiento apresurado y la ausencia de un Sonic 3D la condenaron, marcando el declive de Sega como fabricante de consolas.
+    </p>
+
+    <figure>
+        <img src="{% static 'historia/images/sega_saturn.jpg' %}" alt="Sega Saturn" class="rounded-lg shadow-md w-full h-90 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">La Sega Saturn.</figcaption>
+    </figure>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

@@ -1,0 +1,133 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section>
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">El Poder Portátil (80s y 90s)</h2>
+
+    <p class="text-lg leading-relaxed mb-6">
+        Paralelo a la guerra en los hogares, se libraba otra batalla: la de los bolsillos. 
+        La idea de llevarse los videojuegos a cualquier parte era un sueño… hasta que Nintendo, 
+        gracias a la filosofía de un ingeniero brillante, lo convirtió en una realidad aplastante.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mb-3">La Filosofía de Gunpei Yokoi: <em>Game & Watch</em></h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Gunpei Yokoi, un ingeniero de mantenimiento en Nintendo, tuvo una idea al ver a un hombre de negocios jugar con su calculadora en un tren bala. 
+        A partir de ese momento desarrolló una filosofía que definiría a Nintendo:
+    </p>
+
+    <blockquote class="border-l-4 border-indigo-400 pl-4 italic text-gray-300 my-6">
+        <p class="text-xl font-semibold">“Pensamiento lateral con tecnología desactualizada”.</p>
+        <p>
+            Es decir: <strong>no uses la tecnología más nueva y cara</strong>.  
+            Usa tecnología antigua, barata y probada, pero de forma ingeniosa.
+        </p>
+    </blockquote>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Su primera aplicación fueron los <strong>Game & Watch (1980)</strong>.  
+        Dispositivos simples, con un solo juego por unidad y pantalla LCD. Éxito absoluto.  
+        Aquí también nació el legendario <strong>D-Pad</strong>, diseñado por Yokoi para el Game & Watch de Donkey Kong.
+    </p>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/portatil_game_and_watch.jpg' %}" alt="Game & Watch" class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            Un Game & Watch de doble pantalla (Donkey Kong).
+        </figcaption>
+    </figure>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">El Monolito: Game Boy (1989)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Con la misma filosofía, Yokoi creó la primera consola portátil con <strong>cartuchos intercambiables</strong>: la Game Boy.
+    </p>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/portatil_gameboy.jpg' %}" alt="Game Boy Clásico" class="rounded-lg shadow-md w-full h-96 object-contain float-left mr-8 mb-4">
+    </figure>
+
+    <h4 class="text-xl font-semibold text-gray-300 mb-3">La Competencia (y por qué perdió)</h4>
+    <p class="text-lg leading-relaxed mb-4">
+        Casi al mismo tiempo aparecieron máquinas técnicamente superiores:
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/atari_lynx.jpg' %}" alt="Atari Lynx" class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Atari Lynx (1989).</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/game_gear.jpg' %}" alt="Game Gear" class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Sega Game Gear (1990).</figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-3">
+        <li><strong>Atari Lynx:</strong> Pantalla a color retroiluminada y gráficos avanzados.</li>
+        <li><strong>Game Gear:</strong> Una Master System portátil, también a color y retroiluminada.</li>
+    </ul>
+
+    <p class="text-lg leading-relaxed mb-4">Las destrozaban técnicamente… pero fracasaron.</p>
+
+    <ul class="list-disc list-inside text-lg space-y-3">
+        <li><strong>Batería:</strong> El Game Boy usaba 4 AA y duraba <em>15 a 30 horas</em>.</li>
+        <li><strong>Competencia:</strong> Lynx y Game Gear usaban 6 AA y duraban <em>2 a 4 horas</em>. Inviable.</li>
+    </ul>
+
+    <h4 class="text-xl font-semibold text-gray-300 mt-6 mb-3">La Fórmula Ganadora</h4>
+    <p class="text-lg leading-relaxed mb-4 clear-both">
+        El Game Boy era barato, resistente, con batería eterna y perfecto para jugar todo el día.
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-3">
+        <li>
+            <strong>Tetris incluido:</strong> El “juego homicida” que hizo que millones de adultos compraran la consola.
+        </li>
+        <li>
+            <strong>Sagas portátiles:</strong> <em>Super Mario Land</em> y <em>Link’s Awakening</em> definieron la experiencia portátil.
+        </li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">El Fenómeno Global: Pokémon (1996)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Al final de su vida comercial, el Game Boy estaba débil… hasta que llegó <strong>Pokémon</strong>.
+    </p>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/portatil_pokemon_red_blue.jpg' %}" alt="Pokemon Red y Blue" class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">Pokémon Red/Blue (1996).</figcaption>
+    </figure>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Más que un JRPG, fue un fenómeno cultural. “<strong>¡Atrápalos a todos!</strong>” se volvió un mantra mundial.
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-3">
+        <li><strong>Dos versiones:</strong> Criaturas exclusivas en cada una para fomentar el intercambio.</li>
+        <li><strong>Cable Link:</strong> Para completar la Pokédex, era obligatorio jugar con amigos.</li>
+    </ul>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Pokémon resucitó al Game Boy y creó una de las franquicias más grandes de la historia.
+    </p>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

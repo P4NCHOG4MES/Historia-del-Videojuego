@@ -1,0 +1,70 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section class="text-justify">
+
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">La Odisea del Entretenimiento Interactivo</h2>
+
+    <p class="text-lg leading-relaxed mb-6">
+        Bienvenidos a la <strong>crónica definitiva</strong> de la forma de arte más joven y de crecimiento más acelerado en la historia humana.  
+        Lo que comenzó como un <em>destello de luz</em> en una pantalla militar terminó convirtiéndose en una industria global que, hoy en día, <strong>supera al cine y la música combinados</strong>.
+    </p>
+
+    <p class="text-lg leading-relaxed mb-6">
+        Más que un simple pasatiempo, los videojuegos representan una <strong>colisión de tecnología, arte, música, narrativa y psicología</strong>.  
+        Han transformado la forma en que socializamos, aprendemos e incluso cómo se entrenan médicos y pilotos.  
+        No cabe duda: son la <strong>forma cultural dominante del siglo XXI</strong>.
+    </p>
+
+    <figure class="mb-6">
+        <img src="{% static 'historia/images/inicio_collage_evolucion.jpg' %}" 
+            alt="Evolución de los videojuegos" 
+            class="rounded-lg shadow-md w-full h-96 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            Una mirada visual al avance del videojuego a lo largo de las décadas.
+        </figcaption>
+    </figure>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mb-3">¿Qué encontrarás en este sitio web?</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Este sitio funciona como un <strong>museo digital</strong>.  
+        Su contenido está organizado en <strong>10 eras fundamentales</strong>, cada una marcando una transformación tecnológica y cultural.
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-2 mb-4">
+        <li><strong>Pioneros (50s-60s):</strong> El nacimiento experimental, fruto de la curiosidad en plena Guerra Fría.</li>
+        <li><strong>Era Arcade (70s):</strong> Los salones recreativos y la aparición de los primeros íconos globales.</li>
+        <li><strong>Crisis y Rescate (80s):</strong> La caída de Atari y el renacimiento gracias a la visión de Nintendo.</li>
+        <li><strong>Juego Portátil (80s-90s):</strong> La revolución de llevar el juego en el bolsillo.</li>
+        <li><strong>Guerra 16-Bits (90s):</strong> Sega vs. Nintendo: una batalla que marcó una generación.</li>
+        <li><strong>Revolución 3D (Mid-90s):</strong> La llegada del eje Z y el salto definitivo hacia la tridimensionalidad.</li>
+        <li><strong>Dominio del PC (90s):</strong> El auge de los shooters, la estrategia y el juego en línea.</li>
+        <li><strong>Era Conectada (00s):</strong> Consolas con internet, multijugador moderno y comunidades globales.</li>
+        <li><strong>Era Moderna (10s+):</strong> Juegos como servicio, eSports y la explosión del desarrollo independiente.</li>
+    </ul>
+
+    <p class="text-lg leading-relaxed mt-6">
+        Este sitio es el registro de cómo <strong>cambió nuestra manera de jugar</strong>.  
+        Utiliza la barra de navegación superior para comenzar tu recorrido histórico.
+    </p>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

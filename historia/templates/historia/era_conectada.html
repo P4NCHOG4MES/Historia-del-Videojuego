@@ -1,0 +1,128 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section>
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">La Era Conectada (Los 2000s)</h2>
+    <p class="text-lg leading-relaxed mb-6">
+        La generación de 128 bits. Internet de banda ancha comenzaba a llegar a los hogares. Esta era vio al ganador más dominante de la historia (PS2), la entrada de un gigante del software (Microsoft), la despedida de un pionero (Sega) y el nacimiento del juego en línea como un fenómeno de masas.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-white-300 mb-3">El Último Sueño de SEGA: Dreamcast (1999)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Sega, herida por la Saturn, lo apostó todo. La Dreamcast fue una consola brillante, lanzada un año antes (9/9/99).
+    </p>
+    <figure class="my-6">
+        <img src="{% static 'historia/images/dreamcast.jpg' %}" alt="PlayStation 2" class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            Sega Dreamcast vendio a penas 9.13 millones.
+        </figcaption>
+    </figure>
+    <ul class="list-disc list-inside text-lg space-y-3">
+    <li><strong class="text-white-300">Pionera Online:</strong> Fue la primera consola con un módem incorporado de fábrica. Su visión era el juego online.</li>
+    <li><strong class="text-white-300">Juegos Increíbles:</strong> Soul Calibur, Jet Set Radio, Shenmue y Phantasy Star Online.</li>
+    <li><strong class="text-white-300">La Muerte:</strong> No pudo competir con el marketing de la PS2. Sega la descontinuó en 2001.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-blue-500 mt-8 mb-3">El Monolito: PlayStation 2 (2000)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        La consola más vendida de todos los tiempos (+155 millones).
+    </p>
+    <figure class="my-6">
+        <img src="{% static 'historia/images/conectada_ps2_consola.jpg' %}" alt="PlayStation 2" class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            La consola PlayStation 2 (modelo "fat"), la más vendida de la historia.
+        </figcaption>
+    </figure>
+
+    <ul class="list-disc list-inside text-lg space-y-3">
+        <li><strong class="text-blue-500" >Reproductor de DVD:</strong> El caballo de troya.</li>
+        <li><strong class="text-blue-500">Retrocompatibilidad:</strong> Jugabas todo PS1.</li>
+        <li><strong class="text-blue-500">Catálogo legendario:</strong> MGS2, FFX, Shadow of the Colossus, God of War, Kingdom Hearts.</li>
+        <li><strong class="text-blue-500">GTA III (2001):</strong> El salto definitivo al mundo abierto moderno.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-green-500 mt-8 mb-3">Microsoft entra al juego: XBOX (2001)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Microsoft temía que Sony dominara la sala de estar, así que entró al mercado.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+        <figure>
+            <img src="{% static 'historia/images/conectada_xbox_halo.jpg' %}" alt="Halo" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Halo: Combat Evolved (2001).
+            </figcaption>
+        </figure>
+        <figure>
+            <img src="{% static 'historia/images/conectada_xbox_live.jpg' %}" alt="Xbox Live" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                El dashboard original de Xbox Live.
+            </figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-3 mt-4">
+        <li><strong class="text-green-500">Un PC en una caja:</strong> Disco duro interno, Ethernet.</li>
+        <li><strong class="text-green-500">Halo:</strong> Redefinió los shooters de consola.</li>
+        <li><strong class="text-green-500">Xbox Live (2002):</strong> Introdujo gamertag, lista de amigos, chat de voz y matchmaking.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-purple-400 mt-8 mb-3">Nintendo y el Cubo: GameCube (2001)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Una consola compacta con mini-discos. No vendió mucho, pero dejó joyas enormes.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
+        <figure>
+            <img src="{% static 'historia/images/zelda_tww.jpg' %}" alt="Wind Waker" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">The Wind Waker (2002)</figcaption>
+        </figure>
+        <figure>
+            <img src="{% static 'historia/images/melee.jpg' %}" alt="Melee" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Super Smash Bros Melee (2001)</figcaption>
+        </figure>
+        <figure>
+            <img src="{% static 'historia/images/prime.jpg' %}" alt="Metroid Prime" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Metroid Prime (2002)</figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-3 mt-4">
+        <li><strong class="text-purple-400">Juegos insignia:</strong> Zelda, Smash, Metroid, Animal Crossing, Luigi’s Mansion.</li>
+        <li><strong class="text-purple-400">Resident Evil 4 (2005):</strong> Redefinió el género de acción moderna.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">El PC y el MMO</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Un mercado que crecia más y más que terminaria superando a las consolas, especialmente en los mundos virtuales.
+    </p>
+    <figure class="my-6">
+        <img src="{% static 'historia/images/conectada_wow.jpg' %}" alt="World of Warcraft" class="rounded-lg shadow-md w-full h-80 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">World of Warcraft (2004)</figcaption>
+    </figure>
+
+    <ul class="list-disc list-inside text-lg space-y-3">
+        <li><strong class="text-indigo-300">MMORPGs:</strong> Ultima Online, EverQuest.</li>
+        <li><strong class="text-indigo-300">World of Warcraft (2004):</strong> El MMO más influyente de la historia.</li>
+        <li><strong class="text-indigo-300">Steam (2003):</strong> Valve cambia la distribución de juegos.</li>
+    </ul>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

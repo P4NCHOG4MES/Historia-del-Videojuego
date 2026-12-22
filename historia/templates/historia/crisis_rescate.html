@@ -1,0 +1,162 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section>
+
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">Crisis y Rescate (1983–1985)</h2>
+
+    <p class="text-lg leading-relaxed mb-6">
+        En cuestión de meses, la industria norteamericana pasó de ser un mercado de <strong>3.2 mil millones</strong> 
+        en 1983 a solo <strong>100 millones</strong> en 1985.  
+        Las tiendas declararon oficialmente la “muerte” de los videojuegos.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mb-3">¿Qué causó el Gran Crash del 83?</h3>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+
+        <li>
+            <strong>Pérdida total del control de calidad:</strong>  
+            Atari, tras ser comprada, priorizó marketing sobre ingeniería.  
+            Lanzaban juegos sin importar su estado.
+        </li>
+
+        <li>
+            <strong>Inundación de “Shovelware”:</strong>  
+            Cualquiera podía hacer juegos. Literalmente empresas de <em>comida para perros</em> lanzaron cartuchos.
+        </li>
+
+        <li>
+            <strong>Decepciones colosales:</strong>
+            <ul class="list-circle list-inside ml-6 mt-2 space-y-2">
+                <li><strong>Pac-Man (Atari 2600):</strong> Un port defectuoso que dañó la reputación de la marca.</li>
+                <li><strong>E.T. (1982):</strong> Hecho en 5 semanas; considerado uno de los peores juegos de la historia.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Competencia de computadoras caseras:</strong>  
+            La <strong>Commodore 64</strong> ofrecía juegos y funciones educativas por un precio muy accesible.
+        </li>
+
+    </ul>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/crisis_et_excavacion.jpg' %}" class="rounded-lg shadow-md w-full h-80 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">
+            Excavación de cartuchos de <strong>E.T.</strong> en Alamogordo (2014).
+        </figcaption>
+    </figure>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">🎮 El Rescate Japonés: Nintendo</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Mientras en EE.UU. la palabra “videojuego” era tóxica, en Japón la <strong>Famicom</strong> fue un éxito.
+        Su presidente, <strong>Hiroshi Yamauchi</strong>, decidió entrar al mercado americano.
+    </p>
+
+    <p class="text-lg leading-relaxed mb-4">
+        La estrategia de Nintendo fue brillante y calculada:
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <figure>
+            <img src="{% static 'historia/images/crisis_nes_consola.jpg' %}" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">La NES (1985).</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/crisis_nes_rob.jpg' %}" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">R.O.B., el robot que “disfrazó” a la NES como juguete.</figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6">
+        <li><strong>El “Caballo de Troya”:</strong> La NES se presentó como un juguete, no como una consola.</li>
+        <li><strong>El Chip 10NES:</strong> Mecanismo anti-basura que garantizaba control de calidad.</li>
+        <li><strong>Sello de Calidad Nintendo:</strong> Primera empresa en garantizar que sus juegos no eran basura.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">Las IPs que Salvaron la Industria</h3>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Sin juegos, una consola no existe.  
+        Miyamoto y otros creadores japoneses lanzaron sagas eternas.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/crisis_mario_1-1.jpg' %}" class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Super Mario Bros. (1985).</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/metroid.jpg' %}" class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Metroid (1986).</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/crisis_dragon_quest.jpg' %}" class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Dragon Quest (1986).</figcaption> 
+        </figure>
+    </div>
+
+    <br/>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/zelda_espada.jpg' %}" class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Momento icónico de <strong>Zelda</strong>.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/crisis_zelda_inicio.jpg' %}" class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                The Legend of Zelda (1986).
+            </figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6">
+        <li>
+            <strong>Super Mario Bros. (1985):</strong>  
+            Diseñado para enseñar jugando. Su Mundo 1-1 es una clase magistral.
+        </li>
+
+        <li>
+            <strong>The Legend of Zelda (1986):</strong>  
+            Mundo abierto, exploración y el primer cartucho con batería de guardado.
+        </li>
+
+        <li>
+            <strong>Metroid (1986):</strong>  
+            Creó el género “Metroidvania” y revolucionó la narrativa con su protagonista.
+        </li>
+
+        <li>
+            <strong>Dragon Quest (1986):</strong>  
+            Plantilla del JRPG moderno, con arte de <em>Akira Toriyama</em>.
+        </li>
+    </ul>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

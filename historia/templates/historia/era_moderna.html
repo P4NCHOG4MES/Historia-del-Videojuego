@@ -1,0 +1,120 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section>
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">La Era Moderna (2010s - Hoy)</h2>
+    <p class="text-lg leading-relaxed mb-6">
+        La era actual es la de la fragmentación y la conectividad total.
+        El juego está en tu bolsillo, en tu PC, en tu consola y en la nube.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mb-3">La Generación HD y el Océano Azul (2005-2012)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        La generación que nos introdujo a los gráficos en alta definición.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/moderna_xbox_360.jpg' %}" alt="Xbox 360" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Xbox 360</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/moderna_wii.jpg' %}" alt="Nintendo Wii" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Nintendo Wii</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/moderna_last_of_us.jpg' %}" alt="The Last of Us" class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">The Last of Us (2013)</figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6">
+        <li><strong>Xbox 360 (2005):</strong> Logros, Xbox Live, Gears of War, Mass Effect.</li>
+        <li><strong>PlayStation 3 (2006):</strong> Blu-ray, exclusivos, remontada final.</li>
+        <li><strong>Nintendo Wii (2006):</strong> Fenómeno cultural; Wii Sports cambia todo.</li>
+    </ul>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">Los Pilares de la Era Moderna</h3>
+
+    <h4 class="text-xl font-semibold text-gray-300 mt-4 mb-2">1. La Revolución Indie</h4>
+    <p class="text-lg leading-relaxed mb-4">
+        Equipos pequeños crean éxitos globales gracias a motores accesibles y tiendas digitales.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <figure>
+            <img src="{% static 'historia/images/moderna_minecraft.jpg' %}" alt="Minecraft" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Minecraft (2011)</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/moderna_journey.jpg' %}" alt="Journey" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Journey (2012)</figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-3 mt-4">
+        <li><strong>Minecraft:</strong> El juego más vendido de la historia.</li>
+        <li><strong>Dark Souls (2011):</strong> Nace el género "Souls-like".</li>
+    </ul>
+
+    <h4 class="text-xl font-semibold text-gray-300 mt-4 mb-2">2. El Dominio Móvil</h4>
+    <p class="text-lg leading-relaxed mb-4">
+        La App Store convierte el teléfono en una consola global.
+    </p>
+
+    <h4 class="text-xl font-semibold text-gray-300 mt-4 mb-2">3. Juegos como Servicio</h4>
+    <p class="text-lg leading-relaxed mb-4">
+        El modelo F2P domina: skins, pases de batalla y contenido vivo.
+    </p>
+    <ul class="list-disc list-inside text-lg space-y-3">
+        <li><strong>League of Legends:</strong> Base del modelo moderno.</li>
+        <li><strong>Fortnite:</strong> Juego + plataforma social.</li>
+    </ul>
+
+    <h4 class="text-xl font-semibold text-gray-300 mt-4 mb-2">4. eSports y Streaming</h4>
+    <p class="text-lg leading-relaxed mb-4">
+        Ver videojuegos es tan popular como jugarlos.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">El Presente y el Futuro (2017+)</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <figure>
+            <img src="{% static 'historia/images/moderna_switch_botw.jpg' %}" alt="Nintendo Switch" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Nintendo Switch</figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/moderna_gamepass.jpg' %}" alt="Game Pass" class="rounded-lg shadow-md w-full h-80 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">Game Pass</figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6">
+        <li><strong>Nintendo Switch (2017):</strong> Híbrida, éxito mundial.</li>
+        <li><strong>Servicios:</strong> Game Pass vs. exclusivos de Sony.</li>
+        <li><strong>El Futuro:</strong> Streaming, VR/AR, IA generativa.</li>
+    </ul>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

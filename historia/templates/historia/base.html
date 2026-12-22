@@ -1,0 +1,202 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia del Videojuego</title>
+    
+    <link rel="stylesheet" href="{% static 'estilos.css' %}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{% static 'historia/images/logo.png' %}">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fuente bonita -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Efecto glass para navbar */
+        .glass {
+            background: rgba(31, 41, 55, 0.55);
+            backdrop-filter: blur(8px);
+        }
+
+        /* Fondo con gradientes dinámicos */
+        .gradient-bg {
+            background: radial-gradient(circle at top, #858585ff);
+            background-attachment: fixed;
+        }
+
+        /* Hover suave */
+        .nav-item:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body class="gradient-bg text-gray-100 antialiased">
+
+    <div class="container mx-auto max-w-7xl p-4">
+
+        <!-- HEADER -->
+        <header class="mb-10">
+            
+            <!-- Título -->
+            <div class="flex flex-col items-center mb-6">
+                <img src="{% static 'historia/images/logo.png' %}"
+                    alt="Logo"
+                        class="mb-3 rounded-xl shadow-lg border border-indigo-400/40 max-w-[100px] h-auto">
+
+                <h1 class="text-4xl md:text-5xl font-extrabold text-center text-indigo-300 drop-shadow-lg">
+                    Historia del Videojuego
+                </h1>
+            </div>
+
+            <!-- NAV -->
+            <nav class="glass rounded-xl shadow-2xl border border-white/10">
+                <ul class="flex flex-wrap justify-center p-3">
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'inicio' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'inicio' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'pioneros' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'pioneros' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Pioneros (50s-60s)
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'arcade' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'arcade' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Era Arcade (70s)
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'crisis_rescate' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'crisis_rescate' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Crisis y Rescate (80s)
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'portatil' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'portatil' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Juego Portátil (80s-90s)
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'guerra_consolas' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'guerra_consolas' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Guerra 16-Bits (90s)
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'revolucion_3d' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'revolucion_3d' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Revolución 3D (Mid-90s)
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'pc_gaming' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'pc_gaming' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Dominio del PC (90s)
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'era_conectada' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'era_conectada' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Era Conectada (00s)
+                        </a>
+                    </li>
+
+                    <li class="m-1 nav-item transition-all">
+                        <a href="{% url 'era_moderna' %}"
+                            class="block px-4 py-2 rounded-md font-semibold text-sm
+                            {% if page_name == 'era_moderna' %}
+                                bg-indigo-600 text-white shadow-md
+                            {% else %}
+                                text-gray-300 hover:bg-indigo-500/40 hover:text-white
+                            {% endif %}">
+                            Era Moderna (10s+)
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="bg-gray-800/60 p-6 sm:p-10 rounded-xl shadow-2xl border border-gray-700/40 backdrop-blur-md">
+            {% block content %}
+            {% endblock %}
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="text-center mt-12 text-black-400 text-sm">
+            <p class="opacity-100">Historia del Videojuego (P4NCHOG4MES) - 2025</p>
+        </footer>
+    </div>
+
+</body>
+</html>

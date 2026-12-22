@@ -1,0 +1,170 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section>
+
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">Dominio del PC en los 90s</h2>
+
+    <p class="text-lg leading-relaxed mb-6 text-gray-200">
+        Mientras las consolas libraban su guerra, una plataforma abierta — el <span class="font-semibold text-indigo-300">PC</span> —
+        estaba creando géneros completos y empujando los límites tecnológicos.  
+        Gracias al <span class="italic">teclado</span>, el <span class="italic">mouse</span> y el hardware actualizable,
+        nació un ecosistema imparable de innovación.
+    </p>
+
+    <!-- FPS -->
+    <h3 class="text-3xl font-semibold text-indigo-300 mb-3">
+        1. La Revolución del <span class="italic">Shooter</span> (FPS)
+    </h3>
+    <p class="text-lg leading-relaxed mb-4 text-gray-200">
+        Un pequeño equipo en Texas llamado 
+        <span class="font-bold text-red-400">Id Software</span> (Carmack, Romero, Hall y Adrian Carmack)
+        redefinió el entretenimiento digital.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/pc_wolfenstein_3d.jpg' %}" alt="Wolfenstein 3D"
+                class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Wolfenstein 3D (1992).
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/pc_doom.jpg' %}" alt="DOOM"
+                class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                DOOM (1993).
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/pc_quake.jpg' %}" alt="Quake"
+                class="rounded-lg shadow-md w-full h-72 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Quake (1996).
+            </figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6 text-gray-200">
+        <li><strong class="text-white-300">Wolfenstein 3D (1992):</strong> El “abuelo” del FPS; velocidad pura y acción intensa.</li>
+
+        <li><strong class="text-white-300">DOOM (1993):</strong> Un fenómeno mundial. Su motor gráfico revolucionario
+            y su modelo <span class="italic">Shareware</span> cambiaron la industria.</li>
+
+        <li><strong class="text-white-300">Deathmatch:</strong> DOOM inventó el multijugador competitivo moderno y la cultura
+            de las <span class="font-semibold">LAN Parties</span>.</li>
+
+        <li><strong class="text-white-300">Quake (1996):</strong> Completamente 3D, soporte para internet y el
+            nacimiento real de los <span class="font-semibold">eSports</span>.</li>
+    </ul>
+
+
+    <!-- RTS -->
+    <h3 class="text-3xl font-semibold text-indigo-300 mt-10 mb-3">
+        2. La Edad de Oro de la Estrategia (RTS)
+    </h3>
+    <p class="text-lg leading-relaxed mb-4 text-gray-200">
+        El mouse y teclado eran herramientas perfectas para comandar ejércitos enteros.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/pc_dune_2.jpg' %}" alt="Dune II"
+                class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Dune II (1992), el padre del RTS.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/pc_command_and_conquer.jpg' %}" alt="C&C"
+                class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Command & Conquer (1995).
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/pc_starcraft.jpg' %}" alt="StarCraft"
+                class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                StarCraft (1998).
+            </figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6 text-gray-200">
+        <li><strong class="text-white-300">Dune II (1992):</strong> El molde del RTS moderno.</li>
+        <li><strong class="text-white-300">Command & Conquer (1995):</strong> Estilo, cinemáticas y estrategia accesible.</li>
+        <li><strong class="text-white-300">Warcraft II y StarCraft:</strong> Blizzard redefinió el equilibrio entre facciones;
+            StarCraft levantó los eSports en Corea.</li>
+    </ul>
+
+
+    <!-- Aventura gráfica y RPG -->
+    <h3 class="text-3xl font-semibold text-indigo-300 mt-10 mb-3">
+        3. La Aventura Gráfica y el RPG
+    </h3>
+    <p class="text-lg leading-relaxed mb-4 text-gray-200">
+        El PC fue también el hogar de la narrativa profunda, el humor inteligente y decisiones significativas.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <figure>
+            <img src="{% static 'historia/images/pc_monkey_island.jpg' %}" alt="Monkey Island"
+                class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Monkey Island 2 (1991) de LucasArts.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/pc_diablo.jpg' %}" alt="Diablo"
+                class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Diablo (1996) de Blizzard.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="{% static 'historia/images/pc_half_life.jpg' %}" alt="Half-Life"
+                class="rounded-lg shadow-md w-full h-64 object-cover">
+            <figcaption class="text-center text-gray-400 mt-2 italic">
+                Half-Life (1998) de Valve.
+            </figcaption>
+        </figure>
+    </div>
+
+    <ul class="list-disc list-inside text-lg space-y-4 mt-6 text-gray-200 mb-10">
+        <li><strong class="text-white-300">Aventuras Point-and-Click:</strong> LucasArts y Sierra dominaron con humor, ingenio y narrativa.</li>
+
+        <li><strong class="text-white-300">RPGs Isométricos:</strong> <span class="italic">Fallout</span> y <span class="italic">Baldur’s Gate</span>
+            ofrecieron libertad nunca antes vista.</li>
+
+        <li><strong class="text-white-300">Diablo (1996):</strong> Rápido, oscuro, adictivo. El nacimiento del Action-RPG.</li>
+
+        <li><strong class="text-white-300">Half-Life (1998):</strong> Combinó acción y narrativa sin cinemáticas externas. Un antes y un después.</li>
+    </ul>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}

@@ -1,0 +1,160 @@
+{% extends "historia/base.html" %}
+{% load static %}
+
+{% block content %}
+<section>
+    <h2 class="text-4xl font-semibold text-indigo-300 mb-4">La Guerra de Consolas (1989-1996)</h2>
+
+    <p class="text-lg leading-relaxed mb-6">
+        Esto no fue una simple competencia. <strong>Fue una guerra</strong>.  
+        A finales de los 80, Nintendo dominaba el 90% del mercado: “jugar” significaba “Nintendo”.  
+        Entonces, Sega decidió desafiar al gigante… y lo que vino fue una guerra cultural que marcó a toda una generación.
+    </p>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/guerra_mario_vs_sonic.jpg' %}" alt="Mario vs Sonic" class="rounded-lg shadow-md w-full h-96 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">Mario vs Sonic, el duelo definitivo.</figcaption>
+    </figure>
+
+    <h3 class="text-2xl font-semibold text-blue-400 mb-3">Acto 1: La Llegada del Rebelde (SEGA)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Sega lanzó la <strong>Genesis</strong> en 1989: una potente máquina de 16 bits.  
+        Pero la verdadera guerra comenzó cuando Tom Kalinske llegó a Sega of America. Su estrategia fue pura agresión:
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+        <li><strong>Precio más bajo</strong> para atacar a Nintendo.</li>
+        <li><strong>Marketing feroz:</strong> “Genesis does what Nintendon’t”.</li>
+        <li><strong>Deportes:</strong> Alianza con EA para juegos como <em>John Madden</em>, mejor en Genesis.</li>
+        <li>
+            <strong>La Mascota:</strong> Sonic era lo contrario de Mario: rápido, rebelde, con “actitud”.  
+            Representaba el famoso “Blast Processing”.
+        </li>
+    </ul>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/guerra_sonic_2_tuesday.jpg' %}" alt="Sonic 2sday" class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">Campaña de “Sonic 2sday”.</figcaption>
+    </figure>
+
+    <p class="text-lg leading-relaxed mb-4">
+        “Sonic 2sday” fue el primer lanzamiento mundial simultáneo de un videojuego.  
+        Sega era la marca <em>cool</em>, la de los adolescentes y rebeldes.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-red-400 mt-8 mb-3">Acto 2: El Imperio Contraataca (NINTENDO)</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Nintendo respondió en 1991 con la <strong>Super Nintendo (SNES)</strong>.  
+        Aunque su CPU era más lenta, su hardware gráfico y de audio era un monstruo.
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+        <li><strong>Mejor paleta de colores</strong> y <strong>chip de sonido de Sony</strong>.</li>
+        <li>
+            <strong>Innovación tecnológica:</strong>
+            <ul class="list-circle list-inside ml-6 mt-2 space-y-2">
+                <li><strong>Modo 7:</strong> Fondos rotados y escalados tipo pseudo-3D.</li>
+                <li><strong>Super FX:</strong> Chips extra en cartuchos, permitiendo gráficos 3D reales.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>JRPGs legendarios:</strong> Final Fantasy VI, Secret of Mana, Chrono Trigger.
+        </li>
+    </ul>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/guerra_snes_launch.jpg' %}" alt="Juegos de SNES" class="rounded-lg shadow-md w-full h-80 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">El brillante catálogo de SNES.</figcaption>
+    </figure>
+
+    <h3 class="text-2xl font-semibold text-yellow-300 mt-8 mb-3">Acto 3: La Batalla “Sangrienta”</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        La guerra se definió con dos juegos de pelea:
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-4">
+        <li>
+            <strong>Street Fighter II (1992):</strong> SNES ganó la exclusiva inicial.  
+            Mejor versión visual, aunque Sega reaccionó rápido con control de 6 botones.
+        </li>
+        <li>
+            <strong>Mortal Kombat (1993):</strong> El punto de inflexión.
+            <ul class="list-circle list-inside ml-6 mt-2 space-y-2">
+                <li><strong>SNES:</strong> censura total: sangre cambiada por sudor gris.</li>
+                <li><strong>Genesis:</strong> sangre completa, activada con el código <strong>A-B-A-C-A-B-B</strong>.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/guerra_mortal_kombat.jpg' %}" alt="Mortal Kombat Comparativa" class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">SNES (censurado) vs Genesis (sangre real).</figcaption>
+    </figure>
+
+    <p class="text-lg leading-relaxed mb-4">
+        La versión de Genesis vendió <strong>5 veces más</strong>.  
+        Este conflicto incluso llevó a audiencias en el Senado y a la creación del ESRB.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-gray-400 mt-8 mb-3">Acto 4: La Caída de Sega</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        Sega ganó la guerra cultural… pero perdió por arrogancia.  
+        Sus divisiones interna (Japón vs América) destruyeron su propio momentum.
+    </p>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Para alargar la vida de la Genesis, Sega lanzó periféricos confusos:
+    </p>
+
+    <ul class="list-disc list-inside text-lg space-y-3">
+        <li><strong>Sega CD (1992)</strong></li>
+        <li><strong>32X (1994)</strong></li>
+    </ul>
+
+    <figure class="my-6">
+        <img src="{% static 'historia/images/guerra_sega_cd_32x.jpg' %}" alt="Sega Tower of Power" class="rounded-lg shadow-md w-full h-100 object-cover">
+        <figcaption class="text-center text-gray-400 mt-2 italic">La famosa “Tower of Power”.</figcaption>
+    </figure>
+
+    <p class="text-lg leading-relaxed mb-4">
+        Estos dispositivos fragmentaron el mercado, enfadaron a desarrolladores y confundieron a los consumidores.  
+        Sega gastó recursos mientras Nintendo preparaba la N64…  
+        Y Sony observaba, aprendiendo cada error.
+    </p>
+
+    <h3 class="text-2xl font-semibold text-indigo-300 mt-8 mb-3">Epílogo: ¿Quién Ganó?</h3>
+    <p class="text-lg leading-relaxed mb-4">
+        A corto plazo, Sega ganó el prestigio cultural y cambió la industria.
+    </p>
+
+    <p class="text-lg leading-relaxed mb-4">
+        A largo plazo, Nintendo ganó en ventas y legado.
+    </p>
+
+    <p class="text-lg leading-relaxed mb-4 font-semibold">
+        ¿El verdadero ganador? El jugador.  
+        Esta rivalidad creó la era de mayor creatividad en los videojuegos 2D.
+    </p>
+
+    <p class="text-lg leading-relaxed mb-4 font-semibold">
+        Y luego apareció Sony… lista para dominar.
+    </p>
+
+    <div class="navegacion-eras">
+    
+    {% if anterior %}
+        <a href="{% url anterior %}" class="btn-era btn-anterior">
+            <span>&larr;</span> Era Anterior
+        </a>
+    {% endif %}
+
+    {% if siguiente %}
+        <a href="{% url siguiente %}" class="btn-era btn-siguiente">
+            Siguiente Era <span>&rarr;</span>
+        </a>
+    {% endif %}
+
+</div>
+
+</section>
+{% endblock %}
